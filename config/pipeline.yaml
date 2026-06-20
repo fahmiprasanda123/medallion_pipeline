@@ -1,0 +1,18 @@
+paths:
+  raw_events: data/raw/events
+  users: data/reference/users.csv
+  output: output
+
+# Data quality configuration
+data_quality:
+  # Valid event types (after normalization to uppercase)
+  valid_event_types:
+    - CLICK
+    - VIEW
+    - PURCHASE
+
+  # Default value for missing numeric fields
+  default_value: 0.0
+
+  # Default country for users with missing country
+  default_country: UNKNOWN
